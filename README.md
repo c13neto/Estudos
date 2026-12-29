@@ -11,8 +11,6 @@ Para manter o ambiente limpo e isolar os diferentes contextos de aprendizado, op
 Atualmente, o repositório está dividido nas seguintes branches:
 
 *   **`main`**: A branch principal (onde você está agora), que serve como guia e contém este README explicativo.
-*   **`ufba`**: Atividades, trabalhos e práticas acadêmicas da Faculdade de Computação da UFBA.
-*   **`ford-enter`**: Códigos, exercícios e anotações relacionados ao programa Ford Enter.
 *   **`codeforces`**: Minhas resoluções para os desafios de lógica e programação competitiva do Codeforces.
 *   **`leetcode`**: Soluções e práticas de algoritmos e estruturas de dados do LeetCode.
 
@@ -30,10 +28,11 @@ Se você clonar este repositório, pode visualizar e navegar entre as áreas de 
 
 ```bash
 # Baixar todas as referências de branches do repositório remoto
-git fetch all
+git fetch --all
 
 # Listar todas as frentes de estudo disponíveis
 git branch -a
 
-# Mudar para a branch de estudos que deseja acessar (ex: ufba)
-git checkout ufba
+# Mudar para a branch de estudos que deseja acessar (ex: leetcode)
+git checkout leetcode
+```
